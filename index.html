@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Haotian Xiang</title>
+    <meta name="author" content="Haotian Xiang">
+    <meta name="description" content="Haotian Xiang — Ph.D. student at the University of Georgia working on Bayesian uncertainty quantification for LLMs and decision making in Bayesian optimization, LLM agents, and embodied AI.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Haotian Xiang">
+    <meta property="og:description" content="Ph.D. student at the University of Georgia working on Bayesian uncertainty quantification for LLMs and decision making in Bayesian optimization, LLM agents, and embodied AI.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+
+      <!-- ===================== Header / bio ===================== -->
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Haotian Xiang</h1>
+          <p>
+            I am a Ph.D. student in <a href="https://engineering.uga.edu/">Electrical and Computer Engineering</a> at the <a href="https://www.uga.edu/">University of Georgia</a>, advised by <a href="https://ai.uga.edu/directory/people/qin-lu">Prof. Qin Lu</a> in the PILOT Lab.
+            My research develops Bayesian methods that calibrate the uncertainty of large language models (LLMs), and uses the calibrated uncertainty for decision making in Bayesian optimization, LLM agents, and embodied AI.
+          </p>
+          <p>
+            Before UGA, I received my M.S. in Electrical Engineering from <a href="https://www.columbia.edu/">Columbia University</a>, where I worked with Prof. Sharon Di and Prof. Liam Paninski, and my B.S. in Electrical Engineering from the <a href="https://en.uestc.edu.cn/">University of Electronic Science and Technology of China</a>.
+            In summer 2026, I was a research intern at Eaton Research Labs.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:haotian.xiang@uga.edu">Email</a> &nbsp;/&nbsp;
+            <a href="data/Haotian_Xiang_CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=IFiR5yEAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/hao-tian-xiang/">LinkedIn</a>
+            <!-- &nbsp;/&nbsp; <a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a> -->
+          </p>
+        </div>
+        <div class="bio-photo">
+          <img src="images/profile.jpg" alt="Haotian Xiang" width="480" height="480">
+        </div>
+      </header>
+
+      <!-- ===================== News ===================== -->
+      <section class="section-header">
+        <h2>News</h2>
+        <ul class="news-list">
+          <li><span class="news-date">Dec 2026</span><span>Presenting <a href="#polar-vbll">PoLAR-VBLL</a> at NeurIPS 2026 in Atlanta.</span></li>
+          <li><span class="news-date">Dec 2026</span><span><a href="#racer">RACER</a> is accepted to the AAAI 2027 Main Technical Track.</span></li>
+          <li><span class="news-date">Summer 2026</span><span>Research intern at Eaton Research Labs, Golden, CO.</span></li>
+          <li><span class="news-date">2026</span><span>Papers at NeurIPS 2026, ICASSP 2026, and Asilomar 2026.</span></li>
+        </ul>
+      </section>
+
+      <!-- ===================== Research ===================== -->
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          My research has two connected threads: scalable Bayesian uncertainty quantification for LLMs, and Bayesian decision making that turns this uncertainty into action in LLM agents and robots.
+          Representative papers are <span class="highlight">highlighted</span>; the <a href="#publications">full list</a> is below.
+        </p>
+      </section>
+
+      <div class="subsection"><h3>Scalable Bayesian fine-tuning of LLMs</h3></div>
+      <section class="papers">
+
+        <article class="paper highlighted" id="polar-vbll">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/polar_vbll.jpg" alt="PoLAR-VBLL compared with Laplace-LoRA and BLoB" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <a href="https://neurips.cc/virtual/2026/poster/149427" class="papertitle">Scalable Variational Bayesian Fine-Tuning of LLMs via Orthogonalized Low-Rank Adapters</a>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Bingcong Li</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>NeurIPS</em>, 2026</div>
+            <div class="paper-links"><a href="https://neurips.cc/virtual/2026/poster/149427">poster</a></div>
+            <p class="paper-desc">A variational Bayesian last layer, trained jointly with orthogonalized low-rank adapters, gives fine-tuned LLMs well-calibrated uncertainty at the inference cost of a single backbone forward pass.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="flame">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/flame.jpg" alt="FLAME overview" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <a href="https://arxiv.org/abs/2611.41732" class="papertitle">FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning</a>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Heng Zhang</span>, <span class="author">Ping Xu</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>arXiv</em>, 2026</div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.41732">arXiv</a></div>
+            <p class="paper-desc">Personalized federated fine-tuning of LLMs with a mixture of shared and local LoRA experts, where each client calibrates its predictions with a local Kronecker-factored Laplace posterior.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="lora-vbll">
+          <div class="paper-media">
+            <div class="thumb thumb-text"><strong>LoRA-VBLL</strong><span>LLM surrogates for BO</span></div>
+          </div>
+          <div class="paper-info">
+            <a href="https://arxiv.org/abs/2510.01471" class="papertitle">Fine-Tuning LLMs with Variational Bayesian Last Layers for High-Dimensional Bayesian Optimization</a>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Jinwen Xu</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>Under review at IEEE Transactions on Pattern Analysis and Machine Intelligence</em></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2510.01471">arXiv</a></div>
+            <p class="paper-desc">A LoRA-tuned LLM with a variational Bayesian last-layer regression head serves as the surrogate for high-dimensional Bayesian optimization with irregular inputs, and admits recursive updates as new evaluations arrive.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <div class="subsection"><h3>Bayesian decision making for LLM agents</h3></div>
+      <section class="papers">
+
+        <article class="paper highlighted" id="racer">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/racer.jpg" alt="RACER method overview" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <span class="papertitle">RACER: Role-Aligned Construction for Exploration Rules in LLM Agents</span>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Heng Zhang</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>AAAI</em>, 2027</div>
+            <p class="paper-desc">The LLM constructs a machine-readable belief while classical routines do the sampling and planning, which restores principled exploration with roughly ten times fewer LLM calls than fully verbalized posterior sampling.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="bamd">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/bamd.jpg" alt="Bayesian agentic medical diagnosis" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <span class="papertitle">Bayesian Agentic Medical Diagnosis</span>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Heng Zhang</span>, <span class="author">Konstantinos D. Polyzos</span>, <span class="author">Petar M. Djuri&#263;</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>Under review</em>, 2026</div>
+            <p class="paper-desc">A diagnostic agent that uses the LLM only as a source of calibrated likelihoods and leaves belief updating, test selection, and stopping to Bayesian decision theory, so that every step can be audited.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <div class="subsection"><h3>Bayesian decision making for robots and autonomous systems</h3></div>
+      <section class="papers">
+
+        <article class="paper" id="barm">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/barm.jpg" alt="BARM routing pipeline" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <span class="papertitle">BARM: Bayesian Assistance Routing for Embodied Robot Manipulation over VLM and Human Experts</span>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Heng Zhang</span>, <span class="author">Konstantinos D. Polyzos</span>, <span class="author">Tara Javidi</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>Under review</em>, 2026</div>
+            <p class="paper-desc">For each instruction, a robot decides whether to act with its own policy, consult a vision-language planner, or ask a human, using one Bayesian belief state with closed-form online updates and a sublinear regret guarantee.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="calm">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/calm.jpg" alt="Calibrated monitoring of VLA policies" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <span class="papertitle">Calibrated Monitoring of Instruction&ndash;Execution Mismatch in Vision-Language-Action Policies</span>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Jinwen Xu</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>Under review</em>, 2026</div>
+            <p class="paper-desc">A runtime monitor for frozen vision-language-action policies that reads out, from the policy's own features, a Bayesian estimate of where the commanded action will end, and calibrates the ask-or-execute decision with split conformal prediction.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="cove">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/cove.jpg" alt="COVE overview" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <span class="papertitle">COVE: Calibrated Object Verification and Exploration with Probabilistic Semantic Mapping</span>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Heng Zhang</span>, <span class="author">Jinwen Xu</span>, <span class="author">Qin Lu</span></div>
+            <div class="paper-venue"><em>Under review</em>, 2026</div>
+            <p class="paper-desc">Object-goal navigation with a probabilistic semantic map: uncertainty-aware vision-language features feed a Gaussian-process map that guides Thompson-sampling exploration and conformal verification of the target.</p>
+          </div>
+        </article>
+
+        <article class="paper" id="diffusion-tracking">
+          <div class="paper-media">
+            <div class="thumb"><img src="images/taes.jpg" alt="Diffusion policy with Bayesian expert selection" width="240" height="160"></div>
+          </div>
+          <div class="paper-info">
+            <a href="https://arxiv.org/abs/2604.03404" class="papertitle">Diffusion Policy with Bayesian Expert Selection for Active Multi-Target Tracking</a>
+            <div class="paper-authors"><strong>Haotian Xiang</strong>, <span class="author">Qin Lu</span>, <span class="author">Yaakov Bar-Shalom</span></div>
+            <div class="paper-venue"><em>Under review at IEEE Transactions on Aerospace and Electronic Systems</em></div>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2604.03404">arXiv</a></div>
+            <p class="paper-desc">A multi-head variational Bayesian last layer selects among expert planners for a diffusion policy in active multi-target tracking, using a lower confidence bound on each expert's performance.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- ===================== Full publication list ===================== -->
+      <section class="section-header" id="publications">
+        <h2>Publications</h2>
+      </section>
+
+      <div class="pub-group">
+        <h3>Conference and Journal Papers</h3>
+        <ul class="pub-list">
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Qin Lu. <span class="pub-title">RACER: Role-Aligned Construction for Exploration Rules in LLM Agents.</span> <em>AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027.</li>
+          <li><strong>Haotian Xiang</strong>, Bingcong Li, Qin Lu. <span class="pub-title">Scalable Variational Bayesian Fine-Tuning of LLMs via Orthogonalized Low-Rank Adapters.</span> <em>Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026.</li>
+          <li><strong>Haotian Xiang</strong>, Ping Xu, Zhi Tian, Qin Lu. <span class="pub-title">Personalized Federated Uncertainty-Aware LLM Fine-Tuning.</span> <em>Asilomar Conference on Signals, Systems, and Computers</em>, 2026.</li>
+          <li>Heng Zhang, <strong>Haotian Xiang</strong>, Qin Lu. <span class="pub-title">Kernel Ensemble for Disagreement-Aware Acquisition in Bayesian Optimization and Active Learning.</span> <em>Asilomar Conference on Signals, Systems, and Computers</em>, 2026.</li>
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Qin Lu. <span class="pub-title">Scalable Bayesian Fine-Tuning of LLMs for Multi-Objective Bayesian Optimization.</span> <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 2026.</li>
+          <li><strong>Haotian Xiang</strong>, Qin Lu. <span class="pub-title">Adapting LLMs for High-Dimensional Bayesian Optimization.</span> <em>Asilomar Conference on Signals, Systems, and Computers</em>, 2025. <span class="award">(Oral)</span></li>
+          <li>Yingjian Song*, <strong>Haotian Xiang</strong>*, Qin Lu, et al. <span class="pub-title">Multi-Granularity Supervised Contrastive Learning with Online Adaptation for Contactless In-Bed Posture Classification.</span> <em>Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT / UbiComp)</em>, 2025. <a href="https://doi.org/10.1145/3729464">[DOI]</a></li>
+          <li>Zhaobin Mo, <strong>Haotian Xiang</strong>, Sharon Di. <span class="pub-title">DiffIRM: A Diffusion-Augmented Invariant Risk Minimization Framework for Spatiotemporal Prediction over Graphs.</span> <em>Transportation Science</em>, 59(4), 2025. <a href="https://pubsonline.informs.org/doi/10.1287/trsc.2024.0562">[DOI]</a></li>
+          <li>Zhaobin Mo*, <strong>Haotian Xiang</strong>*, Sharon Di. <span class="pub-title">Cross- and Context-Aware Attention Based Spatial-Temporal Graph Convolutional Networks for Human Mobility Prediction.</span> <em>ACM Transactions on Spatial Algorithms and Systems</em>, 10(4), 2024. <a href="https://dl.acm.org/doi/10.1145/3673227">[DOI]</a></li>
+        </ul>
+
+        <h3>Book Chapter</h3>
+        <ul class="pub-list">
+          <li><strong>Haotian Xiang</strong>, Qin Lu. <span class="pub-title">Uncertainty-Aware Fine-Tuning of LLMs for Reliable Decision-Making in Military Applications.</span> <em>Springer Nature</em>, 2026, to appear.</li>
+        </ul>
+
+        <h3>Preprints and Manuscripts Under Review</h3>
+        <ul class="pub-list">
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Ping Xu, Qin Lu. <span class="pub-title">FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning.</span> <em>arXiv preprint</em>, 2026. <a href="https://arxiv.org/abs/2611.41732">[arXiv]</a></li>
+          <li><strong>Haotian Xiang</strong>, Jinwen Xu, Qin Lu. <span class="pub-title">Fine-Tuning LLMs with Variational Bayesian Last Layers for High-Dimensional Bayesian Optimization.</span> <em>Under review at IEEE Transactions on Pattern Analysis and Machine Intelligence.</em> <a href="https://arxiv.org/abs/2510.01471">[arXiv]</a></li>
+          <li><strong>Haotian Xiang</strong>, Qin Lu, Yaakov Bar-Shalom. <span class="pub-title">Diffusion Policy with Bayesian Expert Selection for Active Multi-Target Tracking.</span> <em>Under review at IEEE Transactions on Aerospace and Electronic Systems.</em> <a href="https://arxiv.org/abs/2604.03404">[arXiv]</a></li>
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Konstantinos D. Polyzos, Petar M. Djuri&#263;, Qin Lu. <span class="pub-title">Bayesian Agentic Medical Diagnosis.</span> <em>Under review.</em></li>
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Konstantinos D. Polyzos, Tara Javidi, Qin Lu. <span class="pub-title">BARM: Bayesian Assistance Routing for Embodied Robot Manipulation over VLM and Human Experts.</span> <em>Under review.</em></li>
+          <li><strong>Haotian Xiang</strong>, Jinwen Xu, Qin Lu. <span class="pub-title">Calibrated Monitoring of Instruction&ndash;Execution Mismatch in Vision-Language-Action Policies.</span> <em>Under review.</em></li>
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Jinwen Xu, Qin Lu. <span class="pub-title">COVE: Calibrated Object Verification and Exploration with Probabilistic Semantic Mapping.</span> <em>Under review.</em></li>
+          <li><strong>Haotian Xiang</strong>, Heng Zhang, Ping Xu, Qin Lu. <span class="pub-title">FedSALT: Subspace-Drift-Guided Adaptive Local Training for Federated LoRA Fine-Tuning.</span> <em>Under review.</em></li>
+          <li>Heng Zhang, <strong>Haotian Xiang</strong>, Konstantinos D. Polyzos, Tara Javidi, Qin Lu. <span class="pub-title">KENDO: Enhancing Bayesian Optimization and Active Learning Through Kernel Diversity.</span> <em>Under review.</em></li>
+          <li>Haoran Lu, Luyang Fang, Ruidong Zhang, &hellip;, <strong>Haotian Xiang</strong>, &hellip;, Qin Lu, &hellip;, Ping Ma. <span class="pub-title">Alignment and Safety in Large Language Models: Safety Mechanisms, Training Paradigms, and Emerging Challenges.</span> <em>arXiv preprint</em>, 2025. <a href="https://arxiv.org/abs/2507.19672">[arXiv]</a></li>
+        </ul>
+        <p class="pub-note">* Equal contribution.</p>
+      </div>
+
+      <!-- ===================== Miscellanea ===================== -->
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="papers">
+        <div class="misc-row">
+          <div class="misc-badge">
+            <div class="colored-box" style="background-color: #fcb97d;"><h2>Education</h2></div>
+          </div>
+          <div class="misc-links">
+            <div>Ph.D. in Electrical and Computer Engineering, University of Georgia, 2024&ndash;present</div>
+            <div>M.S. in Electrical Engineering, Columbia University, 2022&ndash;2023</div>
+            <div>B.S. in Electrical Engineering, University of Electronic Science and Technology of China, 2018&ndash;2022</div>
+          </div>
+        </div>
+        <div class="misc-row">
+          <div class="misc-badge">
+            <div class="colored-box" style="background-color: #aaba9e;"><h2>Experience</h2></div>
+          </div>
+          <div class="misc-links">
+            <div>Grid Intelligence Research Intern, Eaton Research Labs, Golden, CO, May&ndash;Aug. 2026</div>
+          </div>
+        </div>
+        <div class="misc-row">
+          <div class="misc-badge">
+            <div class="colored-box" style="background-color: #c6b89e;"><h2>Service</h2></div>
+          </div>
+          <div class="misc-links">
+            <div>Reviewer: ICML 2026, NeurIPS 2026, AAAI 2027 (Program Committee)</div>
+            <div>Journal reviewer: IEEE Transactions on Aerospace and Electronic Systems, IEEE Open Journal of the Computer Society</div>
+          </div>
+        </div>
+        <div class="misc-row">
+          <div class="misc-badge">
+            <div class="colored-box" style="background-color: #edd892;"><h2>Mentoring</h2></div>
+          </div>
+          <div class="misc-links">
+            <div>A master's student, thesis research on Bayesian active continual learning</div>
+            <div>Three undergraduate students, research on robot manipulation</div>
+          </div>
+        </div>
+        <div class="misc-row">
+          <div class="misc-badge">
+            <div class="colored-box" style="background-color: #b9cde5;"><h2>Honors</h2></div>
+          </div>
+          <div class="misc-links">
+            <div>Graduate School Travel Award, University of Georgia, 2026</div>
+            <div>Merit Student Scholarship, University of Electronic Science and Technology of China, 2019 and 2020</div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
